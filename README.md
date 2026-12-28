@@ -124,7 +124,7 @@
       <img src="https://images.credly.com/size/340x340/images/642ec2c6-43e2-4d2a-b2d4-d2f2decfae5d/blob" width="96" alt="Cisco Ethical Hacker" />
       <br /><br />
       <strong>Cisco Ethical Hacker</strong><br />
-      <sub>Cisco Networking Academy</sub>
+      <sub>Cisco </sub>
     </td>
   </tr>
 </table>
