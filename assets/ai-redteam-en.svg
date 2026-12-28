@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 305" width="900" height="305" role="img" aria-label="AI and LLM Red Team Attack Surface Diagram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1628"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="14%" cy="48%" r="32%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="84%" cy="48%" r="34%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#1E293B"/>
+    </pattern>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F43F5E"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="898" height="303" rx="16" fill="url(#bg)" stroke="#1E3354" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="303" rx="16" fill="url(#dots)"/>
+  <rect x="1" y="1" width="898" height="303" rx="16" fill="url(#redGlow)"/>
+  <rect x="1" y="1" width="898" height="303" rx="16" fill="url(#cyanGlow)"/>
+
+  <!-- Header -->
+  <text x="32" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FB7185">OFFENSIVE AI · ATTACK SURFACE MAP</text>
+  <text x="868" y="34" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#64748B">LLM &amp; AGENTIC TRUST BOUNDARIES</text>
+  <line x1="32" y1="46" x2="868" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Column 1: Adversary -->
+  <rect x="32" y="106" width="150" height="84" rx="12" fill="#1C0E18" stroke="#9F1239" stroke-width="1.3"/>
+  <text x="107" y="136" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FB7185">ADVERSARY</text>
+  <text x="107" y="156" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Untrusted Input</text>
+  <text x="107" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" fill="#94A3B8">Prompts · Docs · Web</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="182" y1="148" x2="220" y2="148" stroke="#F43F5E" stroke-width="1.6" marker-end="url(#arrowRose)"/>
+
+  <!-- Column 2: LLM / Agent Hub -->
+  <rect x="224" y="102" width="144" height="92" rx="12" fill="#0F1C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="296" y="134" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">ORCHESTRATOR</text>
+  <text x="296" y="155" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">LLM / Agent</text>
+  <text x="296" y="175" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" fill="#94A3B8">Reasoning &amp; Control</text>
+
+  <!-- Branch Lines 2 -> 3 -->
+  <path d="M 368 148 C 396 148, 396 80, 424 80" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.8"/>
+  <path d="M 368 148 C 396 148, 396 114, 424 114" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.8"/>
+  <path d="M 368 148 L 424 148" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.8"/>
+  <path d="M 368 148 C 396 148, 396 182, 424 182" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.8"/>
+  <path d="M 368 148 C 396 148, 396 216, 424 216" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.8"/>
+
+  <!-- Column 3: Attack Surfaces -->
+  <rect x="424" y="65" width="194" height="30" rx="7" fill="#0B1526" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="438" y="84" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">System Prompt &amp; Context</text>
+
+  <rect x="424" y="99" width="194" height="30" rx="7" fill="#0B1526" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="438" y="118" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Memory &amp; RAG Retrieval</text>
+
+  <rect x="424" y="133" width="194" height="30" rx="7" fill="#0B1526" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="438" y="152" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Tools / MCP / Internal APIs</text>
+
+  <rect x="424" y="167" width="194" height="30" rx="7" fill="#0B1526" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="438" y="186" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">External Untrusted Content</text>
+
+  <rect x="424" y="201" width="194" height="30" rx="7" fill="#0B1526" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="438" y="220" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Autonomous Actions</text>
+
+  <!-- Lines crossing boundary -->
+  <line x1="618" y1="80" x2="704" y2="96" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrowCyan)"/>
+  <line x1="618" y1="148" x2="704" y2="148" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrowCyan)"/>
+  <line x1="618" y1="216" x2="704" y2="200" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrowCyan)"/>
+
+  <!-- Vertical Security Boundary -->
+  <line x1="664" y1="62" x2="664" y2="234" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="6,5"/>
+  <rect x="628" y="136" width="72" height="24" rx="5" fill="#1F1608" stroke="#D97706" stroke-width="1"/>
+  <text x="664" y="152" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9" font-weight="700" fill="#FBBF24">BOUNDARY</text>
+
+  <!-- Column 4: High-Value Targets -->
+  <rect x="708" y="72" width="160" height="44" rx="9" fill="#091D1A" stroke="#0F766E" stroke-width="1.1"/>
+  <text x="788" y="92" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#34D399">Secrets &amp; Data</text>
+  <text x="788" y="107" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" fill="#94A3B8">Exfiltration · Leakage</text>
+
+  <rect x="708" y="126" width="160" height="44" rx="9" fill="#091D1A" stroke="#0F766E" stroke-width="1.1"/>
+  <text x="788" y="146" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#34D399">Privileged Tools</text>
+  <text x="788" y="161" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" fill="#94A3B8">Excessive Agency</text>
+
+  <rect x="708" y="180" width="160" height="44" rx="9" fill="#091D1A" stroke="#0F766E" stroke-width="1.1"/>
+  <text x="788" y="200" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#34D399">Downstream Systems</text>
+  <text x="788" y="215" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" fill="#94A3B8">Lateral Impact</text>
+
+  <!-- Bottom Offensive Vector Pills -->
+  <line x1="32" y1="252" x2="868" y2="252" stroke="#1E293B" stroke-width="1"/>
+  <rect x="32" y="264" width="122" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="93" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">Prompt Injection</text>
+
+  <rect x="164" y="264" width="126" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="227" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">Indirect Injection</text>
+
+  <rect x="300" y="264" width="116" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="358" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">Agent Hijacking</text>
+
+  <rect x="426" y="264" width="122" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="487" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">Excessive Agency</text>
+
+  <rect x="558" y="264" width="96" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="606" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">Tool Misuse</text>
+
+  <rect x="664" y="264" width="102" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="715" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">Exfiltration</text>
+
+  <rect x="776" y="264" width="92" height="24" rx="6" fill="#180F18" stroke="#4C1D2E" stroke-width="0.9"/>
+  <text x="822" y="280" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDA4AF">MLSecOps</text>
+</svg>

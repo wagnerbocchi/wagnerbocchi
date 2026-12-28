@@ -1,208 +1,140 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,45:0D1726,100:133B5C&height=210&section=header&text=Wagner%20Bocchi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%E2%80%A2%20Cybersecurity%20Engineering%20%E2%80%A2%20Red%20Team%20%E2%80%A2%20AI%20Red%20Team&descAlignY=57&descAlign=50&descSize=16" alt="Wagner Bocchi banner" />
+  <img src="./assets/hero-en.svg" alt="Wagner Bocchi — AI/LLM Security Engineer (Offensive)" width="100%" />
 </div>
 
 <div align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/🇬🇧_English-133B5C?style=flat-square" alt="English"></a>
-  <a href="README-PT.md"><img src="https://img.shields.io/badge/🇧🇷_Português-30363D?style=flat-square" alt="Português"></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/wagner-bocchi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://bocchi.company"><img src="https://img.shields.io/badge/Bocchi_Company-111827?style=flat-square" alt="Bocchi Company"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/EN-English-0EA5E9?style=for-the-badge" alt="English" /></a>
+  <a href="README-PT.md"><img src="https://img.shields.io/badge/PT-Português-1E293B?style=for-the-badge" alt="Português" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/wagner-bocchi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://horusoc.com"><img src="https://img.shields.io/badge/Horus_SOC-0B172A?style=for-the-badge&logo=shield&logoColor=38BDF8" alt="Horus" /></a>
+  <a href="https://bocchi.company"><img src="https://img.shields.io/badge/Bocchi_Company-0F172A?style=for-the-badge" alt="Bocchi Company" /></a>
 </div>
 
----
+<br />
 
-## Engineering systems that need to survive adversaries
+## Core Focus
 
-I'm a **Software Engineer and Cybersecurity Engineer** working across offensive security, defensive engineering, automation, and AI security.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI / LLM Offensive Security</h3>
+      <p>Red-teaming LLMs and agentic workflows to uncover real trust-boundary failures across prompts, memory, RAG pipelines, and tool invocation.</p>
+      <code>LLM Red-Teaming</code> <code>Prompt Injection</code> <code>Agent Hijacking</code> <code>MLSecOps</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Security Engineering</h3>
+      <p>Architecting telemetry pipelines, high-signal detection engineering, and automated incident response built for real operational resilience.</p>
+      <code>SIEM / SOAR</code> <code>Sigma Rules</code> <code>MITRE ATT&amp;CK</code> <code>Detection</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Offensive Security &amp; DevSecOps</h3>
+      <p>Web &amp; API pentesting, attack chaining, Linux and container attack surfaces, CI/CD hardening, and commit-level secret prevention.</p>
+      <code>Pentesting</code> <code>AppSec</code> <code>Containers</code> <code>DevSecOps</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Software &amp; Platform Engineering</h3>
+      <p>Engineering backend services, security tooling, reproducible Dockerized labs, and full-stack security products from the ground up.</p>
+      <code>Python</code> <code>TypeScript</code> <code>Go</code> <code>Docker</code>
+    </td>
+  </tr>
+</table>
 
-My work goes beyond operating security products. I design software, analyze attack surfaces, build offensive tooling, automate security operations, and architect security platforms from the ground up.
+<br />
 
-I'm certified by **Cisco as an Ethical Hacker** and currently building **Sigmaward**, a native SIEM/SOAR/SOC platform developed from scratch at **Bocchi Company**.
-
-```text
-BUILD  → understand the system
-BREAK  → understand the assumptions
-DEFEND → engineer the response
-```
-
-### Engineering domains
-
-| Domain | What I work on |
-|---|---|
-| **Software Engineering** | Backend systems, APIs, services, integrations, automation, architecture |
-| **Offensive Security** | Pentesting, web exploitation, infrastructure attacks, post-exploitation, attack chains |
-| **Security Engineering** | Detection pipelines, telemetry, SIEM/SOAR, incident response, security automation |
-| **AI Red Team** | Prompt injection, agent abuse, tool misuse, LLM attack surfaces, adversarial testing |
-| **Threat Modeling** | MITRE ATT&CK, attack paths, trust boundaries, application and infrastructure architecture |
-
----
-
-# Sigmaward
-
-> **A security operations platform engineered as one system — not a bundle of disconnected tools.**
-
-Sigmaward is my main engineering project: a commercial **SIEM + SOAR + SOC platform** with its own security agents and an architecture designed around detection, investigation, orchestration, and response.
-
-```mermaid
-flowchart LR
-    subgraph Sources[Telemetry Sources]
-        E[Endpoints]
-        S[Servers]
-        C[Cloud / Services]
-    end
-
-    subgraph Sigmaward[SIGMAWARD]
-        AG[Multi-OS Agents]
-        IN[Ingestion & Normalization]
-        DE[Detection & Correlation]
-        IR[Alerts / Incidents]
-        CM[Investigation & Cases]
-        SO[SOAR / Playbooks]
-        TI[Threat Intelligence]
-    end
-
-    Sources --> AG --> IN --> DE --> IR --> CM --> SO
-    TI --> CM
-    TI --> DE
-    SO --> R[Automated Response]
-    R --> Sources
-
-    DE -. MITRE ATT&CK .-> M[Techniques / Tactics]
-```
-
-### What I am engineering inside it
-
-```text
-agent architecture        event ingestion          normalization
-correlation               detection lifecycle      alerting
-incident management       investigation            case management
-SOAR orchestration        automated response       threat intelligence
-MITRE ATT&CK mapping      multi-tenancy            APIs & integrations
-security UX               platform architecture    operational resilience
-```
-
-The objective is not simply to collect logs. The objective is to create an **operational security system** capable of turning telemetry into decisions and decisions into response.
-
-[**Explore the Sigmaward public repository →**](https://github.com/wagnerbocchi/sigmaward-website)
-
----
-
-## Offensive Security & Research
-
-I approach offensive security as an engineering discipline: understand the architecture, map trust relationships, find invalid assumptions, then build reproducible attack paths.
-
-**Current areas of interest:**
-
-- Web application and API security
-- Authentication and authorization failures
-- Post-exploitation and attack chaining
-- Linux and container attack surfaces
-- Network and protocol analysis
-- Vulnerability lifecycle and remediation validation
-- Security tooling and automation
-- LLM / agentic application security
-- Prompt injection and tool-control boundaries
-
-### Public security work
-
-| Repository | Focus |
-|---|---|
-| [**Web Security Academy Series**](https://github.com/wagnerbocchi/Web-Security-Academy-Series) | Practical web exploitation research and PortSwigger labs |
-| [**Pentest Cheat Sheet**](https://github.com/wagnerbocchi/Pentestcheatsheet) | Offensive workflows, commands, payload references and methodology |
-| [**Pentest Lab**](https://github.com/wagnerbocchi/pentest-lab) | Controlled offensive-security experimentation |
-| [**Darkchecker**](https://github.com/wagnerbocchi/darkchecker) | Security tooling and experimentation |
-| [**awesome-blackhat-arsenal**](https://github.com/wagnerbocchi/awesome-blackhat-arsenal) | Offensive-security tooling research and references |
-
----
-
-## AI Red Team
-
-Modern attack surfaces increasingly include **models, agents, tools, memory, retrieval systems, and autonomous workflows**.
-
-My AI security work focuses on testing the boundaries between the model and the systems it can influence.
-
-```text
-User / Attacker
-      │
-      ▼
-   LLM / Agent
-      │
-      ├── Prompt & Context
-      ├── Memory / RAG
-      ├── Tools / APIs
-      ├── External Content
-      └── Autonomous Actions
-             │
-             ▼
-       Security Boundary
-```
-
-Areas I explore include **prompt injection, indirect prompt injection, agent hijacking, excessive agency, unsafe tool invocation, context manipulation, data exfiltration paths, and adversarial evaluation**.
-
----
-
-## Engineering stack
-
-I prefer describing technologies by what I use them for rather than maintaining an exhaustive badge wall.
-
-**Languages**  
-`Python` · `Bash` · `TypeScript` · `JavaScript`
-
-**Platforms & Infrastructure**  
-`Linux` · `Docker` · `Cloud` · `Nginx` · `GitHub Actions` · `APIs` · `Containers`
-
-**Offensive Security**  
-`Burp Suite` · `Nmap` · `Metasploit` · `Wireshark` · `OWASP` · `MITRE ATT&CK`
-
-**Security Engineering**  
-`SIEM` · `SOAR` · `Detection Engineering` · `Incident Response` · `Threat Intelligence` · `Security Automation`
-
-**AI Security**  
-`LLM Security` · `AI Agents` · `Prompt Injection` · `Adversarial Testing` · `Tool Security`
-
----
-
-## Selected engineering work
-
-| Project | Engineering signal |
-|---|---|
-| [**Sigmaward**](https://github.com/wagnerbocchi/sigmaward-website) | Product architecture · SIEM/SOAR · Security Engineering · Multi-agent telemetry |
-| [**Web Security Academy Series**](https://github.com/wagnerbocchi/Web-Security-Academy-Series) | Vulnerability research · Web exploitation |
-| [**Pentest Cheat Sheet**](https://github.com/wagnerbocchi/Pentestcheatsheet) | Offensive methodology · Knowledge engineering |
-| [**Darkchecker**](https://github.com/wagnerbocchi/darkchecker) | Security tooling · Software experimentation |
-| [**Bocchi Company Web**](https://github.com/wagnerbocchi/bocchi-company-web) | Product engineering · Web architecture |
-
----
-
-## Certification
+## AI / LLM Red Team
 
 <div align="center">
-  <img src="https://images.credly.com/size/340x340/images/642ec2c6-43e2-4d2a-b2d4-d2f2decfae5d/blob" width="88" alt="Cisco Ethical Hacker" />
-  <br />
-  <strong>Cisco Ethical Hacker</strong><br />
-  <sub>Cisco Networking Academy</sub>
+  <img src="./assets/ai-redteam-en.svg" alt="AI and LLM Red Team Attack Surface Map" width="100%" />
 </div>
 
----
+<br />
 
-## Engineering principles
-
-```text
-Security starts with architecture.
-Automation should reduce cognitive load, not hide complexity.
-Detection without response is only visibility.
-Offensive security is a way to test engineering assumptions.
-Good security products must be good software products first.
-```
+## Horus — Bocchi Company
 
 <div align="center">
-  <br />
-  <strong>Software Engineering × Offensive Security × Defensive Engineering × AI Security</strong>
+  <a href="https://horusoc.com">
+    <img src="./assets/horus-en.svg" alt="Horus — Unified Cybersecurity Operations Platform" width="100%" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://horusoc.com"><strong>Explore Horus at horusoc.com →</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://bocchi.company"><strong>Bocchi Company →</strong></a>
+</p>
+
+<br />
+
+## Selected Public Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wagnerbocchi/pentest-lab"><strong>pentest-lab</strong></a><br />
+      <sub>Modular Dockerized penetration testing environment built for reproducibility, automation, and SIEM/SOAR integration.</sub><br /><br />
+      <code>Python</code> <code>Docker</code> <code>Shell</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wagnerbocchi/wagner-engineering-security"><strong>wagner-engineering-security</strong></a><br />
+      <sub>Suite of 19 AI-agent skills covering software architecture, offensive/defensive workflows, and security engineering.</sub><br /><br />
+      <code>Python</code> <code>AI Agents</code> <code>Security</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wagnerbocchi/sanitizacao-commit"><strong>sanitizacao-commit</strong></a><br />
+      <sub>Pre-commit hooks and secure repository bootstrap scripts designed to block accidental secret and sensitive data leaks.</sub><br /><br />
+      <code>Shell</code> <code>DevSecOps</code> <code>Git Hooks</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wagnerbocchi/darkchecker"><strong>darkchecker</strong></a><br />
+      <sub>Educational email &amp; password breach exposure checker querying legitimate threat intelligence sources.</sub><br /><br />
+      <code>Python</code> <code>Threat Intel</code>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub><strong>Curated study &amp; research forks:</strong>
+  <a href="https://github.com/wagnerbocchi/Web-Security-Academy-Series">Web-Security-Academy-Series</a> ·
+  <a href="https://github.com/wagnerbocchi/Pentestcheatsheet">Pentestcheatsheet</a> ·
+  <a href="https://github.com/wagnerbocchi/awesome-blackhat-arsenal">awesome-blackhat-arsenal</a></sub>
+</p>
+
+<br />
+
+## Stack & Certification
+
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      <p><strong>Languages</strong><br />
+      <code>Python</code> · <code>TypeScript</code> · <code>JavaScript</code> · <code>Bash</code> · <code>Go</code></p>
+      <p><strong>AI Security</strong><br />
+      <code>LLM Red-Teaming</code> · <code>Prompt Injection</code> · <code>AI Agents</code> · <code>Adversarial Evals</code> · <code>MLSecOps</code></p>
+      <p><strong>Offensive &amp; Infrastructure</strong><br />
+      <code>Burp Suite</code> · <code>Nmap</code> · <code>Metasploit</code> · <code>Wireshark</code> · <code>OWASP</code> · <code>MITRE ATT&amp;CK</code> · <code>Docker</code> · <code>Linux</code></p>
+      <p><strong>Defensive Engineering</strong><br />
+      <code>SIEM</code> · <code>SOAR</code> · <code>EDR</code> · <code>Sigma Rules</code> · <code>Detection Engineering</code> · <code>Incident Response</code></p>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://images.credly.com/size/340x340/images/642ec2c6-43e2-4d2a-b2d4-d2f2decfae5d/blob" width="96" alt="Cisco Ethical Hacker" />
+      <br /><br />
+      <strong>Cisco Ethical Hacker</strong><br />
+      <sub>Cisco Networking Academy</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-en.svg" alt="Build · Break · Defend" width="100%" />
   <br /><br />
-  <sub>Building security systems. Breaking assumptions. Engineering better defenses.</sub>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:133B5C,45:0D1726,100:070B14&height=120&section=footer" alt="footer" />
+  <a href="https://www.linkedin.com/in/wagner-bocchi">LinkedIn</a> ·
+  <a href="https://horusoc.com">horusoc.com</a> ·
+  <a href="https://bocchi.company">bocchi.company</a>
 </div>
